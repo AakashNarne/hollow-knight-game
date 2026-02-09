@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hollow Knight Movement Prototype</title>
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="game-header">
+        <h1>Movement Prototype</h1>
+        <p>Use the keybind panel to remap controls, then move and jump.</p>
+      </header>
+      <section class="controls-panel" aria-label="Keybinds">
+        <h2>Keybinds</h2>
+        <div class="controls-grid">
+          <div class="control-row">
+            <span class="control-label">Move Left</span>
+            <button class="bind-button" type="button" data-action="left">
+              <span class="bind-key" data-bind="left">A / ←</span>
+              <span class="bind-hint">Click to rebind</span>
+            </button>
+          </div>
+          <div class="control-row">
+            <span class="control-label">Move Right</span>
+            <button class="bind-button" type="button" data-action="right">
+              <span class="bind-key" data-bind="right">D / →</span>
+              <span class="bind-hint">Click to rebind</span>
+            </button>
+          </div>
+          <div class="control-row">
+            <span class="control-label">Jump</span>
+            <button class="bind-button" type="button" data-action="jump">
+              <span class="bind-key" data-bind="jump">Space</span>
+              <span class="bind-hint">Click to rebind</span>
+            </button>
+          </div>
+        </div>
+        <p class="controls-note">
+          When rebinding, press the key you want. Your choice saves locally in this browser.
+        </p>
+      </section>
+      <canvas id="game-canvas" width="800" height="450"></canvas>
+      <footer class="game-footer">
+        <span>Placeholder player: square sprite.</span>
+      </footer>
+    </main>
+    <script src="src/main.js"></script>
+  </body>
+</html>
