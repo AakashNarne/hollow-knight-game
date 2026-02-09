@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Python Movement Prototype (Brython)</title>
+    <link rel="stylesheet" href="../src/styles.css" />
+    <script src="https://cdn.jsdelivr.net/npm/brython@3.12.0/brython.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/brython@3.12.0/brython_stdlib.js"></script>
+  </head>
+  <body onload="brython()">
+    <main class="game-shell">
+      <header class="game-header">
+        <h1>Movement Prototype (Python)</h1>
+        <p>Use A/D or ←/→ to move, Space to jump.</p>
+      </header>
+      <canvas id="game-canvas" width="800" height="450"></canvas>
+      <footer class="game-footer">
+        <span>Python via Brython running in the browser.</span>
+      </footer>
+    </main>
+    <script type="text/python" src="main.py"></script>
+  </body>
+</html>

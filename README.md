@@ -24,6 +24,16 @@ python -m http.server 8000
 
 Then open <http://localhost:8000/index.html>. If you see a directory listing, the server is running from the wrong folder—make sure you `cd` into this repo first.
 
+### Python + web server prototype (Brython)
+If you want a Python-driven version that still runs in the browser, use the Brython prototype:
+
+```bash
+cd /path/to/hollow-knight-game
+python -m http.server 8000
+```
+
+Then open <http://localhost:8000/python_web/index.html>.
+
 ## Next steps
 1. Mirror the movement values in GDevelop events.
 2. Add collision tiles and a placeholder level layout.
